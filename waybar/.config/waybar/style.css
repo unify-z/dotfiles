@@ -1,0 +1,299 @@
+@import "mdui.css";
+
+@import "mdui-dynamic.css";
+
+* {
+
+    font-family: "JetBrainsMono Nerd Font", "JetBrains Mono",
+                 "PingFang SC", "Source Han Sans CN", "Noto Sans CJK SC",
+                 sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    min-height: 0;
+    min-width: 0;
+    border: none;
+    border-radius: 0;
+    margin: 0;
+    padding: 0;
+    -gtk-icon-shadow: none;
+    transition: background-color 200ms cubic-bezier(0.2, 0, 0, 1),
+                color            200ms cubic-bezier(0.2, 0, 0, 1),
+                border-color     200ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+window#waybar {
+    background-color: alpha(@md-surface-container, 0.62);
+    color: @md-on-surface;
+    border-bottom: 1px solid alpha(@md-outline-variant, 0.55);
+    border-radius: 0;
+}
+
+window#waybar.hidden {
+    opacity: 0.2;
+}
+
+#window,
+#tray,
+#pulseaudio,
+#network,
+#clock,
+#custom-music,
+#custom-stash,
+#custom-quicksettings {
+    margin: 5px 2px;
+    padding: 0 10px;
+    border-radius: 999px;
+    background-color: alpha(@md-surface-container-high, 0.92);
+    color: @md-on-surface;
+}
+
+#window:hover,
+#tray:hover,
+#network:hover,
+#custom-music:hover,
+#custom-stash:hover {
+    background-color: @md-chip-hover;
+    color: @md-on-surface;
+}
+
+#workspaces {
+    background: transparent;
+    margin: 5px 4px 5px 8px;
+    padding: 0;
+}
+
+#workspaces button {
+    background-color: transparent;
+    color: @md-on-surface-variant;
+    padding: 0 9px;
+    margin: 0 1px;
+    border-radius: 999px;
+    font-weight: 500;
+}
+
+#workspaces button:hover {
+    background-color: @md-state-hover;
+    color: @md-on-surface;
+}
+
+#workspaces button:active {
+    background-color: @md-state-pressed;
+}
+
+#workspaces button.active {
+    background-color: @md-primary-container;
+    color: @md-on-primary-container;
+    font-weight: 700;
+}
+
+#workspaces button.urgent {
+    background-color: @md-error-container;
+    color: @md-on-error-container;
+    font-weight: 700;
+}
+
+#workspaces button.special {
+    background-color: @md-secondary-container;
+    color: @md-on-secondary-container;
+}
+
+#taskbar {
+    background: transparent;
+    margin: 5px 2px;
+    padding: 0;
+}
+
+#taskbar button {
+    background-color: alpha(@md-surface-container-high, 0.92);
+    color: @md-on-surface-variant;
+    padding: 0 8px;
+    margin: 0 1px;
+    border-radius: 999px;
+    transition: background-color 200ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+#taskbar button:hover {
+    background-color: @md-chip-hover;
+    color: @md-on-surface;
+}
+
+#taskbar button.active {
+    background-color: @md-secondary-container;
+    color: @md-on-secondary-container;
+}
+
+#taskbar button.minimized {
+    background-color: alpha(@md-on-surface, 0.06);
+    color: @md-on-surface-variant;
+}
+
+#window {
+    color: @md-on-surface-variant;
+    padding: 0 12px;
+}
+
+#custom-stash {
+    color: @md-secondary;
+}
+
+#custom-stash.empty {
+    background: transparent;
+    padding: 0;
+    margin: 0;
+    min-width: 0;
+    color: transparent;
+}
+
+#custom-music {
+    color: @md-on-surface-variant;
+}
+
+#custom-music.playing {
+    background-color: @md-secondary-container;
+    color: @md-on-secondary-container;
+}
+
+#custom-music.paused {
+    background-color: alpha(@md-surface-container-high, 0.92);
+    color: @md-on-surface-variant;
+}
+
+#custom-music.empty {
+    background: transparent;
+    padding: 0;
+    margin: 0;
+    min-width: 0;
+    color: transparent;
+}
+
+#clock {
+    color: @md-primary;
+    font-weight: 700;
+    padding: 0 14px;
+}
+
+#clock:hover {
+    background-color: @md-chip-hover;
+}
+
+#tray {
+    padding: 0 8px;
+}
+
+#tray > .passive {
+    -gtk-icon-effect: dim;
+}
+
+#tray > .needs-attention {
+    background-color: @md-error-container;
+    border-radius: 999px;
+}
+
+#pulseaudio {
+    background-color: @md-secondary-container;
+    color: @md-on-secondary-container;
+    padding: 0 11px;
+}
+
+#pulseaudio:hover {
+    background-color: @md-secondary-container-hover;
+    color: @md-on-secondary-container;
+}
+
+#pulseaudio.muted {
+    background-color: @md-error-container;
+    color: @md-on-error-container;
+}
+
+#group-metrics {
+    background-color: alpha(@md-surface-container-high, 0.92);
+    border-radius: 999px;
+    margin: 5px 2px;
+    padding: 0 4px;
+    color: @md-on-surface;
+}
+
+#cpu,
+#memory,
+#temperature,
+#disk {
+    background: transparent;
+    color: @md-on-surface;
+    padding: 0 8px;
+    margin: 0;
+    border-radius: 0;
+}
+
+#memory,
+#temperature,
+#disk {
+    border-left: 1px solid alpha(@md-outline-variant, 0.55);
+}
+
+#memory.warning,
+#cpu.warning,
+#disk.warning {
+    color: @md-tertiary;
+}
+
+#memory.critical,
+#cpu.critical,
+#temperature.critical,
+#disk.critical {
+    color: @md-error;
+    font-weight: 700;
+}
+
+#network {
+    color: @md-on-surface;
+    padding: 0 11px;
+}
+
+#network.disconnected,
+#network.disabled {
+    background-color: @md-error-container;
+    color: @md-on-error-container;
+}
+
+#custom-quicksettings {
+    background-color: @md-primary-container;
+    color: @md-on-primary-container;
+    padding: 0 12px;
+    margin-right: 8px;
+    font-weight: 600;
+}
+
+#custom-quicksettings:hover {
+    background-color: @md-primary-container-hover;
+    color: @md-on-primary-container;
+}
+
+tooltip {
+    background-color: @md-inverse-surface;
+    border-radius: 12px;
+    border: 1px solid alpha(@md-outline, 0.25);
+    padding: 8px 12px;
+}
+
+tooltip label {
+    color: @md-inverse-on-surface;
+    font-size: 12px;
+    font-weight: 400;
+}
+
+menu {
+    background-color: alpha(@md-surface-container, 0.96);
+    border: 1px solid alpha(@md-outline-variant, 0.6);
+    border-radius: 12px;
+    padding: 6px;
+}
+
+menuitem {
+    border-radius: 8px;
+    padding: 6px 10px;
+    color: @md-on-surface;
+}
+
+menuitem:hover {
+    background-color: @md-state-hover;
+}

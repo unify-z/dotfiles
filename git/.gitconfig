@@ -1,0 +1,6 @@
+[user]
+	signingkey = DA0B02C6BFC6FEBC49449EB5E0AB1C360B17AA66
+	name = unify-z
+	email = admin@uniu-network.top
+[commit]
+	gpgsign = true

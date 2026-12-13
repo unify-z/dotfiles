@@ -1,0 +1,29 @@
+font = "JetBrainsMono Nerd Font"
+font-size = 13
+prompt-text = "   "
+prompt-padding = 10
+placeholder-text = "搜索应用程序..."
+
+width = 480
+height = 380
+border-width = 2
+outline-width = 0
+corner-radius = 12
+padding-top = 12
+padding-bottom = 12
+padding-left = 16
+padding-right = 16
+
+background-color = #1e1e2ee6
+border-color = #89b4faff
+text-color = #cdd6f4ff
+prompt-color = #89b4faff
+placeholder-color = #6c7086ff
+selection-color = #89b4faff
+selection-background = #313244cc
+selection-background-corner-radius = 8
+selection-background-padding = 4
+
+drun-launch = true
+fuzzy-match = true
+hide-cursor = true

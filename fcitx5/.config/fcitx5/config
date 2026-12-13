@@ -1,0 +1,7 @@
+[Hotkey]
+AltTriggerKeys/0=Shift_L
+
+ModifierOnlyKeyTimeout=-1
+
+[Behavior]
+ActiveByDefault=True

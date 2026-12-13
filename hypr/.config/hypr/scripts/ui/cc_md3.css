@@ -1,0 +1,234 @@
+* {
+    font-family: "JetBrainsMono Nerd Font", "PingFang SC",
+                 "Source Han Sans CN", "Noto Sans CJK SC", sans-serif;
+    text-shadow: none;
+    -gtk-icon-shadow: none;
+}
+
+window#cc-bg,
+window#cc-window {
+    background: transparent;
+}
+
+button,
+scale,
+trough,
+highlight,
+slider {
+    background-image: none;
+    box-shadow: none;
+}
+
+.cc-container {
+    background-color: alpha(@md-surface-container, 0.96);
+    border: 1px solid alpha(@md-outline-variant, 0.65);
+    border-radius: 24px;
+    padding: 16px;
+}
+
+.cc-time-label {
+    font-size: 28px;
+    font-weight: 500;
+    color: @md-on-surface;
+}
+
+.cc-date-label {
+    font-family: "PingFang SC", "Source Han Sans CN", sans-serif;
+    font-size: 12px;
+    font-weight: 400;
+    color: @md-on-surface-variant;
+}
+
+.cc-icon-btn {
+    background-color: @md-surface-container-highest;
+    color: @md-on-surface-variant;
+    border: none;
+    border-radius: 999px;
+    min-width: 34px;
+    min-height: 34px;
+    padding: 0;
+    font-size: 15px;
+}
+
+.cc-icon-btn:hover {
+    background-color: @md-chip-hover;
+    color: @md-on-surface;
+}
+
+.cc-tile {
+    background-color: @md-surface-container-high;
+    color: @md-on-surface;
+    border: none;
+    border-radius: 18px;
+    padding: 8px 14px;
+    min-height: 45px;
+}
+
+.cc-tile:hover {
+    background-color: @md-chip-hover;
+}
+
+.cc-tile:active {
+    background-color: @md-state-pressed;
+}
+
+.cc-tile-icon {
+
+    font-family: "JetBrainsMono Nerd Font", "JetBrains Mono", sans-serif;
+    font-size: 18px;
+    min-width: 26px;
+    margin-right: 5px;
+    color: @md-on-surface-variant;
+}
+
+.cc-tile-title,
+.cc-tile-sub {
+
+    font-family: "PingFang SC", "Source Han Sans CN", "Noto Sans CJK SC", sans-serif;
+}
+
+.cc-tile-title {
+    font-size: 12px;
+    font-weight: 500;
+    color: @md-on-surface;
+}
+
+.cc-tile-sub {
+    font-size: 9px;
+    font-weight: 400;
+    color: @md-on-surface-variant;
+}
+
+.cc-tile.active {
+    background-color: @md-primary-container;
+}
+
+.cc-tile.active:hover {
+    background-color: @md-primary-container-hover;
+}
+
+.cc-tile.active .cc-tile-icon,
+.cc-tile.active .cc-tile-title,
+.cc-tile.active .cc-tile-sub {
+    color: @md-on-primary-container;
+}
+
+.cc-slider-box {
+    background-color: @md-surface-container-high;
+    border-radius: 18px;
+    padding: 0 11px;
+    min-height: 40px;
+}
+
+.cc-slider-icon-btn {
+    background: transparent;
+    color: @md-on-surface-variant;
+    border: none;
+    padding: 0;
+    min-width: 28px;
+    font-size: 16px;
+}
+
+.cc-slider-icon-btn:hover {
+    color: @md-on-surface;
+}
+
+.cc-val-label {
+    color: @md-on-surface-variant;
+    font-size: 11px;
+    font-weight: 500;
+    min-width: 36px;
+}
+
+scale {
+    min-height: 30px;
+    padding: 0;
+    background: transparent;
+}
+
+scale trough {
+    background-color: @md-surface-variant;
+    border: none;
+    border-radius: 999px;
+    min-height: 5px;
+}
+
+scale highlight {
+    background-color: @md-primary;
+    border-radius: 999px;
+}
+
+scale slider {
+    background-color: @md-primary;
+    border: none;
+    border-radius: 2px;
+    min-width: 4px;
+    min-height: 16px;
+    margin: -6px;
+    padding: 0;
+}
+
+.cc-app-btn {
+    background-color: @md-surface-container-highest;
+    color: @md-on-surface;
+    border: none;
+    border-radius: 999px;
+    padding: 5px 9px;
+    min-height: 30px;
+}
+
+.cc-app-btn:hover {
+    background-color: @md-chip-hover;
+}
+
+.cc-app-btn:active {
+    background-color: @md-state-pressed;
+}
+
+.cc-app-btn label {
+    color: @md-on-surface;
+    font-size: 11px;
+    font-weight: 500;
+}
+
+.cc-footer {
+    margin-top: 4px;
+    padding-top: 10px;
+    border-top: 1px solid alpha(@md-outline-variant, 0.55);
+}
+
+.cc-pbtn {
+    background-color: transparent;
+    color: @md-on-surface-variant;
+    border: none;
+    border-radius: 999px;
+    min-width: 44px;
+    min-height: 38px;
+    padding: 0;
+    font-size: 16px;
+}
+
+.cc-pbtn:hover {
+    background-color: @md-surface-container-highest;
+    color: @md-on-surface;
+}
+
+.cc-pbtn.lock:hover {
+    background-color: @md-primary-container;
+    color: @md-on-primary-container;
+}
+
+.cc-pbtn.suspend:hover {
+    background-color: @md-secondary-container;
+    color: @md-on-secondary-container;
+}
+
+.cc-pbtn.reboot:hover {
+    background-color: @md-tertiary-container;
+    color: @md-on-tertiary-container;
+}
+
+.cc-pbtn.power:hover {
+    background-color: @md-error-container;
+    color: @md-on-error-container;
+}

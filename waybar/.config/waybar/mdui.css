@@ -1,0 +1,48 @@
+@define-color md-primary                  #d0bcff;
+@define-color md-on-primary               #371e73;
+@define-color md-primary-container        #4f378b;
+@define-color md-on-primary-container     #eaddff;
+@define-color md-inverse-primary          #6750a4;
+
+@define-color md-secondary                #ccc2dc;
+@define-color md-on-secondary             #332d41;
+@define-color md-secondary-container      #4a4458;
+@define-color md-on-secondary-container   #e8def8;
+
+@define-color md-tertiary                 #efb8c8;
+@define-color md-on-tertiary              #492532;
+@define-color md-tertiary-container       #633b48;
+@define-color md-on-tertiary-container    #ffd8e4;
+
+@define-color md-error                    #f2b8b5;
+@define-color md-on-error                 #601410;
+@define-color md-error-container          #8c1d18;
+@define-color md-on-error-container       #f9dedc;
+
+@define-color md-surface                        #141218;
+@define-color md-surface-dim                    #141218;
+@define-color md-surface-bright                 #3b383e;
+@define-color md-surface-container-lowest       #0f0d13;
+@define-color md-surface-container-low          #1d1b20;
+@define-color md-surface-container              #211f26;
+@define-color md-surface-container-high         #2b2930;
+@define-color md-surface-container-highest      #36343b;
+
+@define-color md-on-surface               #e6e1e5;
+@define-color md-on-surface-variant       #cac4d0;
+@define-color md-surface-variant          #49454f;
+@define-color md-outline                  #938f99;
+@define-color md-outline-variant          #444746;
+
+@define-color md-inverse-surface          #e6e1e5;
+@define-color md-inverse-on-surface       #313033;
+
+@define-color md-state-hover              rgba(230, 225, 229, 0.08);
+@define-color md-state-focus              rgba(230, 225, 229, 0.12);
+@define-color md-state-pressed            rgba(230, 225, 229, 0.12);
+
+@define-color md-chip-hover               #444148;
+
+@define-color md-secondary-container-hover #565065;
+
+@define-color md-primary-container-hover  #5b4494;
