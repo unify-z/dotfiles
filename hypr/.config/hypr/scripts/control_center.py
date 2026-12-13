@@ -237,7 +237,7 @@ def get_status_json():
         icons.append(ICONS["night_on"])
     icons.append(ICONS["settings"])
 
-    text = "  ".join(icons)
+    text = " ".join(icons)
 
     tooltip_lines = [
         "󰒓 控制中心 (点击打开，或按 Super+A)",

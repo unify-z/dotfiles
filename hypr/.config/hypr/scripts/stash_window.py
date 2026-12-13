@@ -185,9 +185,9 @@ def status():
         return
 
     icons = [get_icon(c.get("class", "")) for c in ordered_clients]
-    icon_str = " ".join(icons[:6])
-    if len(icons) > 6:
-        icon_str += " …"
+    icon_str = " ".join(icons[:2])
+    if len(icons) > 2:
+        icon_str += "…"
 
     tooltip_lines = [f"󱂬 后台收纳栈 ({count} 个应用，后进先出，点击或 Super+Shift+S 取回):"]
     for i, c in enumerate(ordered_clients, 1):
@@ -198,7 +198,7 @@ def status():
         tooltip_lines.append(f"{i}. [{cls_name}] {title}")
 
     print(json.dumps({
-        "text": f"󱂬 [ {icon_str} ] ({count})",
+        "text": f"󱂬 {icon_str} ({count})",
         "alt": "stashed",
         "tooltip": "\n".join(tooltip_lines),
         "class": "stashed"
