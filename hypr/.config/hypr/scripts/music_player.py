@@ -3,6 +3,7 @@ import os
 import sys
 import json
 import socket
+import unicodedata
 import urllib.parse
 import urllib.request
 import subprocess
@@ -137,6 +138,21 @@ def format_seconds(seconds: float) -> str:
     sec = s % 60
     return f"{m:02d}:{sec:02d}"
 
+def _truncate_display_width(text: str, max_cols: int = 16) -> str:
+    total = sum(2 if unicodedata.east_asian_width(ch) in ("W", "F") else 1 for ch in text)
+    if total <= max_cols:
+        return text
+    width = 0
+    out = []
+    for ch in text:
+        w = 2 if unicodedata.east_asian_width(ch) in ("W", "F") else 1
+        if width + w > max_cols - 1:
+            break
+        out.append(ch)
+        width += w
+    return "".join(out) + "…"
+
+
 def get_waybar_status_json() -> str:
     info = get_music_info()
     if not info.get("active") or info.get("status") == "Stopped":
@@ -150,8 +166,7 @@ def get_waybar_status_json() -> str:
     display_text = f"{title}"
     if artist:
         display_text += f" - {artist}"
-    if len(display_text) > 26:
-        display_text = display_text[:25] + "…"
+    display_text = _truncate_display_width(display_text, 14)
 
     text = f"{icon} {display_text}"
     tooltip_lines = [
