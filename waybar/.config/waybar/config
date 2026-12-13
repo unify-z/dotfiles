@@ -4,6 +4,7 @@
     "position": "top",
     "height": 38,
     "spacing": 0,
+    "fixed-center": true,
 
     "modules-left": [
         "hyprland/workspaces",
@@ -23,7 +24,7 @@
 
     "group/metrics": {
         "orientation": "horizontal",
-        "modules": ["cpu", "memory", "temperature", "disk"]
+        "modules": ["cpu", "memory", "temperature"]
     },
 
     "hyprland/workspaces": {
@@ -36,6 +37,7 @@
     "custom/stash": {
         "format": "{}",
         "return-type": "json",
+        "hide-empty-text": true,
         "exec": "/home/unifyz/.config/hypr/scripts/stash_window.sh status",
         "signal": 8,
         "interval": 2,
@@ -46,6 +48,7 @@
     "custom/music": {
         "format": "{}",
         "return-type": "json",
+        "hide-empty-text": true,
         "exec": "/home/unifyz/.config/hypr/scripts/music_player.sh status",
         "interval": 1,
         "signal": 7,
@@ -65,6 +68,7 @@
         "on-click-middle": "close",
         "all-outputs": false,
         "active-first": false,
+        "squash-list": ["*"],
         "ignore-list": [
             "explorer.exe",
             "gameviewer.exe",
@@ -75,14 +79,14 @@
 
     "hyprland/window": {
         "format": "{}",
-        "max-length": 18,
+        "max-length": 8,
         "separate-outputs": true,
         "tooltip": true
     },
 
     "clock": {
-        "interval": 30,
-        "format": "󰃭  {:%m-%d  %H:%M}",
+        "interval": 1,
+        "format": "󰃭 {:%m-%d %H:%M:%S %Z}",
         "tooltip-format": "<big>{:%Y %B}</big>\n<tt><small>{calendar}</small></tt>",
         "calendar": {
             "mode": "month",
@@ -107,13 +111,13 @@
 
     "tray": {
         "icon-size": 16,
-        "spacing": 6
+        "spacing": 4
     },
 
     "pulseaudio": {
         "scroll-step": 5,
-        "format": "{icon}  {volume}%",
-        "format-muted": "󰝟  Muted",
+        "format": "{icon} {volume}%",
+        "format-muted": "󰝟 Muted",
         "format-icons": {
             "default": ["󰕿", "󰖀", "󰕾"]
         },
@@ -124,7 +128,7 @@
 
     "cpu": {
         "interval": 1,
-        "format": "<span foreground='#cac4d0'>󰻠</span>  {usage}%",
+        "format": "<span foreground='#cac4d0'>󰻠</span> {usage}%",
         "states": {
             "warning": 75,
             "critical": 90
@@ -134,7 +138,7 @@
 
     "memory": {
         "interval": 2,
-        "format": "<span foreground='#cac4d0'>󰍛</span>  {percentage}%",
+        "format": "<span foreground='#cac4d0'>󰍛</span> {percentage}%",
         "states": {
             "warning": 80,
             "critical": 92
@@ -145,27 +149,17 @@
     "temperature": {
         "hwmon-path": "/sys/class/hwmon/hwmon3/temp1_input",
         "critical-threshold": 80,
-        "format": "<span foreground='#cac4d0'>󰔏</span>  {temperatureC}°C",
+        "format": "<span foreground='#cac4d0'>󰔏</span> {temperatureC}°C",
         "tooltip-format": "温度 {temperatureC}°C"
-    },
-
-    "disk": {
-        "interval": 30,
-        "path": "/",
-        "format": "<span foreground='#cac4d0'>󰋊</span>  {percentage_used}%",
-        "states": {
-            "warning": 80,
-            "critical": 92
-        },
-        "tooltip-format": "根分区 {used} / {total}（剩余 {free}）"
     },
 
     "network": {
         "interval": 1,
         "interface": "enp2s0",
-        "format-ethernet": "<span foreground='#cac4d0'>󰈀</span>  {bandwidthDownBits}",
-        "format-wifi": "<span foreground='#cac4d0'>󰇫</span>  {essid}",
-        "format-disconnected": "󰈂  Off",
+        "max-length": 14,
+        "format-ethernet": "<span foreground='#cac4d0'>󰈀</span> {bandwidthDownBits}",
+        "format-wifi": "<span foreground='#cac4d0'>󰇫</span> {essid}",
+        "format-disconnected": "󰈂 Off",
         "format-linked": "󰈀",
         "tooltip-format": "{ifname}  {ipaddr}/{cidr}\n󰕒 {bandwidthUpBits}   󰇚 {bandwidthDownBits}"
     },

@@ -40,8 +40,8 @@ window#waybar.hidden {
 #custom-music,
 #custom-stash,
 #custom-quicksettings {
-    margin: 5px 2px;
-    padding: 0 10px;
+    margin: 5px 1px;
+    padding: 0 6px;
     border-radius: 999px;
     background-color: alpha(@md-surface-container-high, 0.92);
     color: @md-on-surface;
@@ -58,14 +58,14 @@ window#waybar.hidden {
 
 #workspaces {
     background: transparent;
-    margin: 5px 4px 5px 8px;
+    margin: 5px 1px 5px 4px;
     padding: 0;
 }
 
 #workspaces button {
     background-color: transparent;
     color: @md-on-surface-variant;
-    padding: 0 9px;
+    padding: 0 5px;
     margin: 0 1px;
     border-radius: 999px;
     font-weight: 500;
@@ -99,14 +99,14 @@ window#waybar.hidden {
 
 #taskbar {
     background: transparent;
-    margin: 5px 2px;
+    margin: 5px 1px;
     padding: 0;
 }
 
 #taskbar button {
     background-color: alpha(@md-surface-container-high, 0.92);
     color: @md-on-surface-variant;
-    padding: 0 8px;
+    padding: 0 4px;
     margin: 0 1px;
     border-radius: 999px;
     transition: background-color 200ms cubic-bezier(0.2, 0, 0, 1);
@@ -129,7 +129,14 @@ window#waybar.hidden {
 
 #window {
     color: @md-on-surface-variant;
-    padding: 0 12px;
+    padding: 0 6px;
+}
+
+window#waybar.empty #window {
+    background: transparent;
+    padding: 0;
+    margin: 0;
+    min-width: 0;
 }
 
 #custom-stash {
@@ -169,7 +176,7 @@ window#waybar.hidden {
 #clock {
     color: @md-primary;
     font-weight: 700;
-    padding: 0 14px;
+    padding: 0 9px;
 }
 
 #clock:hover {
@@ -177,7 +184,7 @@ window#waybar.hidden {
 }
 
 #tray {
-    padding: 0 8px;
+    padding: 0 6px;
 }
 
 #tray > .passive {
@@ -192,7 +199,7 @@ window#waybar.hidden {
 #pulseaudio {
     background-color: @md-secondary-container;
     color: @md-on-secondary-container;
-    padding: 0 11px;
+    padding: 0 8px;
 }
 
 #pulseaudio:hover {
@@ -208,45 +215,41 @@ window#waybar.hidden {
 #group-metrics {
     background-color: alpha(@md-surface-container-high, 0.92);
     border-radius: 999px;
-    margin: 5px 2px;
-    padding: 0 4px;
+    margin: 5px 1px;
+    padding: 0 2px;
     color: @md-on-surface;
 }
 
 #cpu,
 #memory,
-#temperature,
-#disk {
+#temperature {
     background: transparent;
     color: @md-on-surface;
-    padding: 0 8px;
+    padding: 0 6px;
     margin: 0;
     border-radius: 0;
 }
 
 #memory,
-#temperature,
-#disk {
+#temperature {
     border-left: 1px solid alpha(@md-outline-variant, 0.55);
 }
 
 #memory.warning,
-#cpu.warning,
-#disk.warning {
+#cpu.warning {
     color: @md-tertiary;
 }
 
 #memory.critical,
 #cpu.critical,
-#temperature.critical,
-#disk.critical {
+#temperature.critical {
     color: @md-error;
     font-weight: 700;
 }
 
 #network {
     color: @md-on-surface;
-    padding: 0 11px;
+    padding: 0 8px;
 }
 
 #network.disconnected,
@@ -258,8 +261,8 @@ window#waybar.hidden {
 #custom-quicksettings {
     background-color: @md-primary-container;
     color: @md-on-primary-container;
-    padding: 0 12px;
-    margin-right: 8px;
+    padding: 0 8px;
+    margin-right: 6px;
     font-weight: 600;
 }
 
