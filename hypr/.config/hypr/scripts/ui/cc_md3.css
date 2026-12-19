@@ -232,3 +232,162 @@ scale slider {
     background-color: @md-error-container;
     color: @md-on-error-container;
 }
+
+/* ---------------- Bluetooth page ---------------- */
+.cc-page-title {
+    font-family: "PingFang SC", "Source Han Sans CN", "Noto Sans CJK SC", sans-serif;
+    font-size: 18px;
+    font-weight: 500;
+    color: @md-on-surface;
+}
+
+.cc-page-sub {
+    font-family: "PingFang SC", "Source Han Sans CN", "Noto Sans CJK SC", sans-serif;
+    font-size: 10px;
+    font-weight: 400;
+    color: @md-on-surface-variant;
+}
+
+.bt-section-head {
+    margin-top: 2px;
+    padding: 0 4px;
+}
+
+.bt-section-title {
+    font-family: "PingFang SC", "Source Han Sans CN", "Noto Sans CJK SC", sans-serif;
+    font-size: 11px;
+    font-weight: 500;
+    color: @md-on-surface-variant;
+}
+
+.bt-section-count {
+    font-size: 10px;
+    font-weight: 500;
+    color: @md-on-surface-variant;
+}
+
+.bt-device-row {
+    background-color: @md-surface-container-high;
+    border-radius: 18px;
+    padding: 8px 10px;
+    min-height: 42px;
+}
+
+.bt-device-icon {
+    font-family: "JetBrainsMono Nerd Font", "JetBrains Mono", sans-serif;
+    font-size: 19px;
+    min-width: 28px;
+    margin-right: 2px;
+    color: @md-on-surface-variant;
+}
+
+.bt-device-row.connected .bt-device-icon {
+    color: @md-primary;
+}
+
+.bt-device-name {
+    font-family: "PingFang SC", "Source Han Sans CN", "Noto Sans CJK SC", sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+    color: @md-on-surface;
+}
+
+.bt-device-sub {
+    font-family: "PingFang SC", "Source Han Sans CN", "Noto Sans CJK SC", sans-serif;
+    font-size: 9px;
+    font-weight: 400;
+    color: @md-on-surface-variant;
+}
+
+.bt-pill {
+    background-color: @md-surface-container-highest;
+    color: @md-on-surface;
+    border: none;
+    border-radius: 999px;
+    padding: 0 12px;
+    min-height: 28px;
+    font-family: "PingFang SC", "Source Han Sans CN", "Noto Sans CJK SC", sans-serif;
+    font-size: 11px;
+    font-weight: 500;
+}
+
+.bt-pill:hover {
+    background-color: @md-chip-hover;
+}
+
+.bt-pill:active {
+    background-color: @md-state-pressed;
+}
+
+.bt-pill.primary {
+    background-color: @md-primary;
+    color: @md-on-primary;
+}
+
+.bt-pill.primary:hover {
+    background-color: @md-primary-hover;
+}
+
+.bt-pill.connected {
+    background-color: @md-secondary-container;
+    color: @md-on-secondary-container;
+}
+
+.bt-pill.connected:hover {
+    background-color: @md-secondary-container-hover;
+}
+
+.bt-pill:disabled {
+    background-color: alpha(@md-surface-container-highest, 0.55);
+    color: alpha(@md-on-surface-variant, 0.75);
+}
+
+.bt-pill.primary:disabled {
+    background-color: alpha(@md-primary, 0.45);
+    color: alpha(@md-on-primary, 0.8);
+}
+
+.bt-mini-btn {
+    min-width: 28px;
+    min-height: 28px;
+    padding: 0;
+    font-size: 11px;
+}
+
+.bt-mini-btn:disabled {
+    background-color: alpha(@md-surface-container-highest, 0.45);
+    color: alpha(@md-on-surface-variant, 0.6);
+}
+
+.bt-empty {
+    background-color: alpha(@md-surface-container-low, 0.85);
+    border: 1px solid alpha(@md-outline-variant, 0.35);
+    border-radius: 16px;
+    padding: 12px 14px;
+    color: @md-on-surface-variant;
+    font-family: "PingFang SC", "Source Han Sans CN", "Noto Sans CJK SC", sans-serif;
+    font-size: 10px;
+    font-weight: 400;
+}
+
+.bt-msg {
+    font-family: "PingFang SC", "Source Han Sans CN", "Noto Sans CJK SC", sans-serif;
+    font-size: 10px;
+    font-weight: 400;
+    color: @md-on-surface-variant;
+    padding: 0 4px;
+}
+
+.bt-msg.error {
+    color: @md-error;
+}
+
+.cc-tile:disabled {
+    background-color: alpha(@md-surface-container-high, 0.55);
+}
+
+.cc-tile:disabled .cc-tile-icon,
+.cc-tile:disabled .cc-tile-title,
+.cc-tile:disabled .cc-tile-sub {
+    color: alpha(@md-on-surface-variant, 0.55);
+}
